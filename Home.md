@@ -1,4 +1,4 @@
-Welcome to the pmarcotti wiki!
+pmarcotti wiki!
 
 Este Wiki eh para testar
 
